@@ -1,0 +1,64 @@
+# --- Secrets & Environment ---
+.env
+.env.local
+.env.prod
+*.pem
+*.key
+*.crt
+secrets/
+credentials/
+
+# --- Build ---
+.gradle
+build/
+!gradle/wrapper/gradle-wrapper.jar
+!**/src/main/**/build/
+!**/src/test/**/build/
+
+# --- IDE ---
+.idea/
+*.iws
+*.iml
+*.ipr
+out/
+.apt_generated
+.classpath
+.factorypath
+.project
+.settings
+.springBeans
+.sts4-cache
+bin/
+!**/src/main/**/bin/
+!**/src/test/**/bin/
+
+### VS Code ###
+.vscode/
+*.code-workspace
+
+### NetBeans ###
+/nbproject/private/
+/nbbuild/
+/dist/
+/nbdist/
+/.nb-gradle/
+
+# --- OS ---
+.DS_Store
+Thumbs.db
+*.swp
+*.swo
+*~
+~$*
+
+# --- Logs & Temp ---
+*.log
+logs/
+tmp/
+temp/
+
+# --- Docker ---
+docker-data/
+
+# --- Helpers ---
+HELP.md
